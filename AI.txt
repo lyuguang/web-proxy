@@ -1,0 +1,7 @@
+1. Ask the AI how to set up Firefox browser to use a proxy with localhost and port 8000.
+2. Ask the AI how to check the Cache-Control header information using the terminal command:
+```
+curl -I http://example.com/
+```
+
+3. Ask the AI how to build your own HTTP server to test stage 4 and stage 5.
